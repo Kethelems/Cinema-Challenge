@@ -3,11 +3,16 @@
 **/*credentials*
 **/*password*
 
-# Relatórios com dados sensíveis
+# Relatórios e logs de testes
 **/log.html
 **/report.html
 **/output.xml
+**/playwright-log.txt
 **/results/
+log.html
+report.html
+output.xml
+playwright-log.txt
 
 # Arquivos temporários
 **/*.tmp
