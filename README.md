@@ -4,6 +4,7 @@
 ![Sprint](https://img.shields.io/badge/sprint-08-blue)
 ![Semana](https://img.shields.io/badge/semana-15-lightgrey)
 ![Tech](https://img.shields.io/badge/Robot_Framework-✓-green)
+![Tech](https://img.shields.io/badge/Postman-✓-green)
 ![Type](https://img.shields.io/badge/Testes_Automatizados-Fullstack-blue)
 
 ---
