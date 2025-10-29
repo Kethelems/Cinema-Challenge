@@ -979,6 +979,96 @@ Usuário ADMIN autenticado
 
 ---
 
+### CT-037 – Criar usuário com dados válidos
+**Prioridade:** 🟡 Média  
+**Tags:** @api @usuarios @criacao @positivo @regressao  
+**Isolamento de Dados:** Email com timestamp único
+
+**Pré-condição:**
+- API em execução
+- Banco de dados acessível
+
+**Dados de Teste:**
+```json
+{
+  "name": "Test User",
+  "email": "testuser_<timestamp>@example.com"
+}
+```
+
+**Passos Detalhados:**
+1. Abrir Postman ou script de automação
+2. Enviar POST para /users
+3. Inserir body com dados acima
+4. Executar requisição
+
+**Resultado Esperado:**
+- 201 Created
+- JSON com dados do usuário criado
+
+**Pós-condição:**
+- Usuário criado no banco de dados
+
+---
+
+### CT-038 – Obter perfil de usuário por ID
+**Prioridade:** 🟡 Média  
+**Tags:** @api @usuarios @consulta @positivo @regressao  
+**Isolamento de Dados:** Usuário válido deve existir
+
+**Pré-condição:**
+- Usuário existente no sistema
+- ID de usuário válido
+
+**Dados de Teste:**
+ID de usuário existente
+
+**Passos Detalhados:**
+1. Abrir Postman ou script de automação
+2. Enviar GET para /users/{id}
+3. Substituir {id} com ID de usuário válido
+4. Executar requisição
+
+**Resultado Esperado:**
+- 200 OK
+- JSON com dados do usuário (sem senha)
+
+**Pós-condição:**
+- Nenhuma mudança no sistema
+
+---
+
+### CT-039 – Atualizar perfil de usuário
+**Prioridade:** 🟡 Média  
+**Tags:** @api @usuarios @atualizacao @positivo @regressao  
+**Isolamento de Dados:** Usuário válido deve existir
+
+**Pré-condição:**
+- Usuário existente no sistema
+- ID de usuário válido
+
+**Dados de Teste:**
+```json
+{
+  "name": "Updated User"
+}
+```
+
+**Passos Detalhados:**
+1. Abrir Postman ou script de automação
+2. Enviar PUT para /users/{id}
+3. Inserir body com dados acima
+4. Executar requisição
+
+**Resultado Esperado:**
+- 200 OK
+- JSON com dados atualizados do usuário
+
+**Pós-condição:**
+- Dados do usuário atualizados no banco
+
+---
+
 ## Notas de Execução de Testes
 
 ### Legenda de Prioridade:
