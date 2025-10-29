@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation     Test suite for validating theater-related functionalities in the cinema project.   
-Resource          ../resources/theaters.resource
-Resource          ../resources/sessions.resource       
+Resource          ../resources/keywords/theaters.resource
+Resource          ../resources/keywords/sessions.resource       
 
 Suite Setup    Start Session
 

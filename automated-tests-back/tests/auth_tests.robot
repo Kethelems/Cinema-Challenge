@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation      Test suite for authentication endpoints including registration, login, and user profile management.
-Resource           ../resources/auth.resource
+Resource           ../resources/keywords/auth.resource
 
 Suite Setup    Start Session
 

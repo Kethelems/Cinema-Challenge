@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation      Test suite for validating reservation functionalities in the cinema project.     
-Resource           ../resources/reservations.resource
+Resource           ../resources/keywords/reservations.resource
 
 Suite Setup    Start Session
 

@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation       Test suite for validating cinema session functionalities. 
-Resource            ../resources/sessions.resource
+Resource            ../resources/keywords/sessions.resource
 
 Suite Setup    Start Session
 

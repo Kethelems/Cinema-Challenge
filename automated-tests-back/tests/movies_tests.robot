@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation       Test suite for validating the functionality and features of the Movies section.
-Resource            ../resources/movies.resource
+Resource            ../resources/keywords/movies.resource
 
 Suite Setup    Start Session
 

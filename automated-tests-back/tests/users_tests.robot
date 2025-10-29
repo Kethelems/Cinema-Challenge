@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation      Test suite for validating user-related functionalities in the cinema project.  
-Resource           ../resources/users.resource
-Resource           ../resources/auth.resource
+Resource           ../resources/keywords/users.resource
+Resource           ../resources/keywords/auth.resource
 
 Suite Setup    Start Session
 

@@ -11,15 +11,16 @@ Este diretório contém a suíte completa de testes automatizados para a API Cin
 ```
 automated-tests/
 ├── resources/                    # Keywords e variáveis reutilizáveis
-│   ├── variables/               # Configurações base
-│   │   ├── base.resource        # URLs, bibliotecas e configurações gerais
-│   │   └── variables.resource   # Endpoints e dados de teste
-│   ├── auth.resource           # Keywords de autenticação
-│   ├── movies.resource         # Keywords de filmes
-│   ├── reservations.resource   # Keywords de reservas
-│   ├── sessions.resource       # Keywords de sessões
-│   ├── theaters.resource       # Keywords de teatros
-│   └── users.resource          # Keywords de usuários
+│   ├── keywords/                # Keywords reutilizáveis
+│   │   ├── auth.resource        # Keywords de autenticação
+│   │   ├── movies.resource      # Keywords de filmes
+│   │   ├── reservations.resource # Keywords de reservas
+│   │   ├── sessions.resource    # Keywords de sessões
+│   │   ├── theaters.resource    # Keywords de teatros
+│   │   └── users.resource       # Keywords de usuários
+│   └── variables/               # Configurações base
+│       ├── base.resource        # URLs, bibliotecas e configurações gerais
+│       └── variables.resource   # Endpoints e dados de teste
 ├── tests/                      # Suítes de teste
 │   ├── auth_tests.robot        # Testes de autenticação
 │   ├── movies_tests.robot      # Testes de filmes
@@ -126,7 +127,7 @@ robot --outputdir results --name "Cinema API Tests" tests/
 
 ## Keywords Principais
 
-### Autenticação (`auth.resource`)
+### Autenticação (`keywords/auth.resource`)
 - `Register User` - Registrar novo usuário
 - `User Login` - Fazer login
 - `Get User Profile Data` - Obter dados do perfil
@@ -134,13 +135,13 @@ robot --outputdir results --name "Cinema API Tests" tests/
 - `Generate Random Email` - Gerar email aleatório
 - `Status Should Be` - Validar status HTTP
 
-### Filmes (`movies.resource`)
+### Filmes (`keywords/movies.resource`)
 - `Get All Movies` - Listar todos os filmes
 - `Create Movie` - Criar novo filme
 - `Edit Movie By ID` - Editar filme
 - `Delete Movie` - Deletar filme
 
-### Usuários (`users.resource`)
+### Usuários (`keywords/users.resource`)
 - `Get All Users` - Listar usuários (admin)
 - `Create User` - Criar usuário
 - `Update User by Admin` - Atualizar usuário (admin)
