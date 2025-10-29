@@ -1,0 +1,58 @@
+{"level":30,"time":"2025-10-28T18:18:45.364Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Listening on 127.0.0.1:53636"}
+(node:18176) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-10-28T18:18:45.728Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-10-28T18:18:45.786Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Adding browser to stack: chromium, version: 140.0.7339.16"}
+{"level":30,"time":"2025-10-28T18:18:45.787Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-10-28T18:18:45.786Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-10-28T18:18:45.796Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-10-28T18:18:45.796Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@ad759d30e6fd7694e83c1ef27bfe49cb\"},\"headless\":true,\"_contextStack\":[],\"id\":\"browser=27ecdf92-40d8-451a-a29f-6c25b22bd03d\"}"}
+{"level":30,"time":"2025-10-28T18:18:45.807Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Setting default timeout for context context=47e245fe-1d3e-4c82-80ef-f1d899dbb648 to 10000"}
+{"level":30,"time":"2025-10-28T18:18:45.807Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Changed active context: context=47e245fe-1d3e-4c82-80ef-f1d899dbb648"}
+{"level":30,"time":"2025-10-28T18:18:45.856Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Video path: undefined"}
+{"level":30,"time":"2025-10-28T18:18:45.856Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Changed active page"}
+{"level":30,"time":"2025-10-28T18:18:45.871Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method newPage"}
+{"level":30,"time":"2025-10-28T18:18:45.876Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:18:45.883Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:18:55.908Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:18:55.910Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:18:55.913Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:18:55.915Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:05.943Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:05.945Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:05.947Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:05.949Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:15.971Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:15.972Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:15.976Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:15.979Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:25.998Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:26.001Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:26.004Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:26.006Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.035Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.037Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.039Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.040Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.051Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.053Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.056Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:36.057Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.077Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.078Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.082Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.084Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.087Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.088Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.090Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.093Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.096Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.097Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-10-28T18:19:46.100Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Changed active context: context=47e245fe-1d3e-4c82-80ef-f1d899dbb648"}
+{"level":30,"time":"2025-10-28T18:19:46.100Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Changing current active page: page=4bf8355f-d7f7-4bab-ab1e-061b172d5a1f"}
+{"level":30,"time":"2025-10-28T18:19:46.100Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Changed active page"}
+{"level":30,"time":"2025-10-28T18:19:46.103Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-10-28T18:19:46.108Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Removed page=e8d0de65-c597-4a20-8a7d-6426d3499c9b from context=47e245fe-1d3e-4c82-80ef-f1d899dbb648 page stack"}
+{"level":30,"time":"2025-10-28T18:19:46.110Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-10-28T18:19:46.165Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-10-28T18:19:46.191Z","pid":18176,"hostname":"DESKTOP-VPA5AKB","msg":"End of node method closeAllBrowsers"}

@@ -1,0 +1,19 @@
+# Arquivos de credenciais
+**/credentials.resource
+**/*credentials*
+**/*password*
+
+# Relatórios com dados sensíveis
+**/log.html
+**/report.html
+**/output.xml
+**/results/
+
+# Arquivos temporários
+**/*.tmp
+**/*.log
+**/browser/
+
+# Configurações locais
+**/.env
+**/config.local.*
