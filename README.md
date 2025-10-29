@@ -198,12 +198,14 @@ Todos os arquivos de documentação estão disponíveis na pasta [`/docs`](./doc
 - **doc-Back/test-cases.md** - Casos de teste detalhados API
 - **doc-Back/test-execution-report.md** - Relatório de execução API
 - **doc-Back/test-fixes-report.md** - Relatório de correções
+- **doc-Back/bug-report.md** - Bugs identificados durante testes API
 
 ### Documentação Frontend:
 - **doc-Front/test-plan-ui.md** - Plano estratégico de testes UI
 - **doc-Front/test-scenarios-ui.md** - Cenários de teste UI
 - **doc-Front/test-execution-report-ui.md** - Relatório de execução UI
 - **doc-Front/test-corrections-report-ui.md** - Relatório de correções UI
+- **doc-Front/bug-report-ui.md** - Bugs identificados durante testes UI
 
 ### Documentação Geral:
 - **innovation-roadmap.md** - Roadmap de inovações propostas
@@ -312,6 +314,30 @@ Os resultados dos testes são armazenados no diretório `/results` e incluem:
 - 🔄 Pipeline CI/CD com GitHub Actions
 
 **Nota:** Este projeto representa uma base sólida e funcional para testes de API, com documentação profissional e estrutura escalável para futuras expansões.
+
+---
+
+## Colaboração e Agradecimentos
+
+### 🤝 **Colaboradores do Projeto**
+
+Este projeto foi desenvolvido com apoio e colaboração de:
+
+**Colegas da Trilha QA:**
+- **Suporte técnico:** Colegas da turma auxiliaram na resolução de problemas com Robot Framework e configuração de ambiente
+- **Code Review:** Revisão de código e boas práticas compartilhadas durante desenvolvimento
+- **Brainstorming:** Discussões sobre estratégias de teste e cobertura de cenários
+- **Troubleshooting:** Ajuda mútua na resolução de bugs e configurações de ambiente
+
+**Mentoria e Orientação:**
+- **Instrutores:** Orientação sobre melhores práticas de automação e estruturação de projetos
+- **Comunidade:** Troca de experiências e soluções em fóruns e grupos de estudo
+
+### 🙏 **Agradecimentos Especiais**
+
+- **Equipe de QA:** Pela colaboração na definição de cenários críticos
+- **Desenvolvedores:** Pelo suporte na compreensão das regras de negócio
+- **Comunidade Robot Framework:** Pelas soluções e exemplos compartilhados
 
 ---
 
