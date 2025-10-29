@@ -2,20 +2,19 @@
 
 ## ⚠️ IMPORTANTE - CREDENCIAIS
 
-### Arquivo Original vs Versão Limpa
+### Arquivo de Collection
 
-- **`Cinema App.postman_collection.json`** - Arquivo original com dados de teste
-- **`Cinema App.postman_collection.CLEAN.json`** - Versão limpa para versionamento
+- **`Cinema App.postman_collection.json`** - Collection com placeholders seguros
 
 ### Como Usar
 
 1. **Para desenvolvimento local:**
-   - Use o arquivo original com credenciais de teste
    - Configure variáveis de ambiente no Postman
+   - Substitua placeholders por dados reais de teste
 
-2. **Para versionamento:**
-   - Use apenas a versão CLEAN
-   - Substitua placeholders por dados reais
+2. **Para execução:**
+   - Use variáveis de ambiente
+   - Substitua placeholders por dados válidos
 
 ### Configuração Segura
 

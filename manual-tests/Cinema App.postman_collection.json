@@ -1,8 +1,8 @@
 {
 	"info": {
 		"_postman_id": "e7e9d67c-483f-4f1a-a97b-32dfab43715c",
-		"name": "Cinema App - CLEAN VERSION",
-		"description": "Collection limpa sem credenciais expostas",
+		"name": "Cinema App",
+		"description": "API test collection for Cinema App endpoints",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
 	},
 	"item": [
