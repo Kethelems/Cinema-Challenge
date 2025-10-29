@@ -112,7 +112,7 @@ robot --include security tests/
 
 ## Keywords Principais
 
-### Interface (`ui_keywords.resource`)
+### Interface (`keywords/ui_keywords.resource`)
 - `Open Cinema App` - Abrir aplicação
 - `Login As Admin` - Login como administrador
 - `Login As User` - Login como usuário comum
