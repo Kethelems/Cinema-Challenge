@@ -361,3 +361,4 @@ Este projeto foi desenvolvido com base na aplicação **Cinema App**, criada por
 ## English Version
 
 The English version of this README is available in [`README-en.md`](./README-en.md).
+

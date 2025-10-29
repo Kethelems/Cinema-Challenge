@@ -759,3 +759,4 @@ Enquanto a maioria dos projetos executa testes de forma linear, esta abordagem i
 - [Prompt GenAI](./genai-prompt-evolution.md) - Evolução contínua com IA
 - [README Principal](../README.md) - Visão geral do projeto
 - [Cenários de Teste](./test-cases.md) - Casos de teste detalhados
+

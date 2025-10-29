@@ -45,7 +45,7 @@ pip install robotframework-faker
 ```
 
 ### Ambiente
-- **API Cinema App** rodando em `http://localhost:3000`
+- **API Cinema App** rodando em `http://localhost:5000`
 - **Python 3.8+**
 - **Banco de dados** configurado e acessível
 
@@ -153,7 +153,7 @@ robot --outputdir results --name "Cinema API Tests" tests/
 
 ### Variáveis de Ambiente (`variables.resource`)
 ```robot
-${BASE_API_URL}       http://localhost:3000/api/v1
+${BASE_API_URL}       http://localhost:5000/api/v1
 ${ADMIN_EMAIL}        admin@example.com
 ${USER_EMAIL}         user@example.com
 ```

@@ -14,7 +14,7 @@ Página de navegação de filmes exibe mensagem de erro inesperada
 - **Versão da Aplicação:** v0.1.0
 - **Plataforma:** Web
 - **Navegador:** Chrome
-- **URL:** http://localhost:3002
+- **URL:** http://localhost:5000
 - **Sistema Operacional:** Windows 10
 
 🧠 **Contexto do Defeito:**
@@ -56,7 +56,7 @@ Página de perfil do usuário não exibe conteúdo esperado após login
 - **Módulo:** User Profile UI
 - **Ambiente:** Desenvolvimento
 - **Plataforma:** Web
-- **URL:** http://localhost:3002/profile
+- **URL:** http://localhost:5000/profile
 
 🧠 **Contexto do Defeito:**
 - **Caso de Teste em execução:** User Can Access Profile After Login
@@ -93,7 +93,7 @@ Painel administrativo retorna erro 404 ao tentar gerenciar filmes
 🧪 **Identificação do Objetivo de Teste e Ambiente:**
 - **Módulo:** Admin Panel UI
 - **Ambiente:** Desenvolvimento
-- **URL:** http://localhost:3002/admin
+- **URL:** http://localhost:5000/admin
 
 🧠 **Contexto do Defeito:**
 - **Caso de Teste em execução:** Admin Can Manage Movies
@@ -130,7 +130,7 @@ Controle de acesso falha: usuário comum acessa área administrativa
 🧪 **Identificação do Objetivo de Teste e Ambiente:**
 - **Módulo:** Security/Authorization UI
 - **Ambiente:** Desenvolvimento
-- **URL:** http://localhost:3002/admin
+- **URL:** http://localhost:5000/admin
 
 🧠 **Contexto do Defeito:**
 - **Caso de Teste em execução:** User Cannot Access Admin Without Permission
@@ -141,7 +141,7 @@ Usuário comum (sem privilégios administrativos) consegue acessar a URL do pain
 
 📎 **Evidências do Defeito:**
 ```
-'http://localhost:3002/admin' contains '/admin'
+'http://localhost:5000/admin' contains '/admin'
 ```
 
 🎯 **Resultado Esperado:**
@@ -172,7 +172,7 @@ URL permanece em /admin, indicando que o acesso não foi bloqueado adequadamente
 - **Dados estruturados:** `tests/output.xml`
 - **Execução:** 15/01/2025 - Robot Framework
 - **Total de testes:** 10 (6 passou, 4 falharam)
-- **URL Base:** http://localhost:3002
+- **URL Base:** http://localhost:5000
 
 ## 🚨 Impacto nos Usuários
 

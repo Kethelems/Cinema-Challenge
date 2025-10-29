@@ -222,3 +222,4 @@ Application Should Handle Network Errors Gracefully
     # Aplicação deve continuar funcionando
     Page Should Contain Element    css=body
     Page Should Not Contain    Erro fatal
+

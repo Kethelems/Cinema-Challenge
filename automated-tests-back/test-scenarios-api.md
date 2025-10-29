@@ -59,7 +59,7 @@ Este documento contém cenários detalhados de teste manual para os endpoints da
 **Passos Detalhados:**
 1. Abrir Postman ou script de automação
 2. Selecionar método POST
-3. Enviar requisição para http://localhost:3000/api/v1/auth/register
+3. Enviar requisição para http://localhost:5000/api/v1/auth/register
 4. Inserir body com dados acima
 5. Executar requisição
 
@@ -393,7 +393,7 @@ ID: "abc123"
 
 **Passos Detalhados:**
 1. Abrir Postman ou script de automação
-2. Enviar POST para http://localhost:3000/api/v1/movies
+2. Enviar POST para http://localhost:5000/api/v1/movies
 3. Header: Authorization: Bearer <token-admin>
 4. Inserir body com dados acima
 5. Executar requisição
@@ -1091,7 +1091,7 @@ ID de usuário existente
 - Documentar dependências de dados entre casos de teste
 
 ### Ambiente de Teste:
-- **API Base URL:** http://localhost:3000/api/v1
+- **API Base URL:** http://localhost:5000/api/v1
 - **Ferramenta:** Postman ou Robot Framework
 - **Autenticação:** Bearer Token JWT
 - **Banco de Dados:** MongoDB (ambiente de teste)

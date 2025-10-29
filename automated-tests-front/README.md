@@ -36,7 +36,7 @@ pip install robotframework-browser
 ```
 
 ### Ambiente
-- **Frontend Cinema App** rodando em `http://localhost:3000`
+- **Frontend Cinema App** rodando em `http://localhost:5000`
 - **Backend API** rodando em `http://localhost:5000`
 - **Chrome/Firefox** instalado
 - **WebDriver** configurado
@@ -125,7 +125,7 @@ robot --include security tests/
 
 ### Variáveis de Ambiente
 ```robot
-${BASE_URL}           http://localhost:3000
+${BASE_URL}           http://localhost:5000
 ${TEST_NAME}          Test User
 ${TEST_PASSWORD}      password123
 ${ADMIN_EMAIL}        admin@example.com

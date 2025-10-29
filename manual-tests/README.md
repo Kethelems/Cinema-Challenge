@@ -95,7 +95,7 @@ Cinema API Tests
 
 | Variável | Valor Atual |
 |----------|-------------|
-| base_url | http://localhost:3000/api/v1 |
+| base_url | http://localhost:5000/api/v1 |
 | token_user | (definido após login válido) |
 | token_admin | (definido após login de admin) |
 | user_email | maria_qa_{{timestamp}}@example.com |
@@ -161,3 +161,4 @@ Cinema API Tests
 - [Documentação](../docs/) - Toda documentação do projeto
 - [README Principal](../README.md) - Visão geral do projeto
 - [Testes Automatizados](../automated-tests/) - Testes Robot Framework
+

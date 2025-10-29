@@ -1,7 +1,7 @@
 # Log Detalhado de Execução dos Testes - Cinema API
 
 **Data de Execução:** 28/10/2025  
-**Ambiente:** Local (localhost:3000)  
+**Ambiente:** Local (localhost:5000)  
 **Framework:** Robot Framework  
 **Total de Testes:** 39  
 **Taxa de Sucesso:** 84.6% (33 passaram, 6 falharam)

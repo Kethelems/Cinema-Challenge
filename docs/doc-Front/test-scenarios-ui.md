@@ -10,7 +10,7 @@ Este documento contém cenários detalhados de teste manual para a interface do 
 **Isolamento de Dados:** Email com timestamp deve ser usado para evitar duplicação
 
 **Pré-condição:**
-- Frontend rodando em http://localhost:3002
+- Frontend rodando em http://localhost:5000
 - API backend funcionando
 - Navegador Chrome disponível
 
@@ -24,7 +24,7 @@ Confirmar Senha: password123
 
 **Passos Detalhados:**
 1. Abrir navegador Chrome
-2. Navegar para http://localhost:3002/register
+2. Navegar para http://localhost:5000/register
 3. Aguardar carregamento completo da página
 4. Preencher campo "Nome" com dados de teste
 5. Preencher campo "Email" com email único
@@ -59,7 +59,7 @@ Senha: password123
 ```
 
 **Passos Detalhados:**
-1. Navegar para http://localhost:3002/login
+1. Navegar para http://localhost:5000/login
 2. Aguardar carregamento do formulário
 3. Inserir email nos dados de teste
 4. Inserir senha nos dados de teste
@@ -91,7 +91,7 @@ Senha: admin123
 ```
 
 **Passos Detalhados:**
-1. Navegar para http://localhost:3002/login
+1. Navegar para http://localhost:5000/login
 2. Inserir credenciais de admin
 3. Clicar em "Entrar"
 4. Verificar acesso a funcionalidades administrativas
@@ -116,7 +116,7 @@ Senha: admin123
 
 **Passos Detalhados:**
 1. Fazer login como admin (CT-UI-003)
-2. Navegar para http://localhost:3002/admin
+2. Navegar para http://localhost:5000/admin
 3. Localizar seção "Filmes" ou "Movies"
 4. Clicar para acessar gestão de filmes
 5. Verificar interface de CRUD
@@ -320,7 +320,7 @@ Nova Role: admin
 **Dados de Teste:**
 ```
 Usuário: testuser@example.com (role: user)
-URL: http://localhost:3002/admin
+URL: http://localhost:5000/admin
 ```
 
 **Passos Detalhados:**
@@ -463,8 +463,8 @@ URL: http://localhost:3002/admin
 - `@regressao`: Testes para suíte de regressão
 
 ### Ambiente de Teste:
-- **Frontend:** http://localhost:3002
-- **Backend API:** http://localhost:3000
+- **Frontend:** http://localhost:5000
+- **Backend API:** http://localhost:5000
 - **Navegador:** Chrome (versão mais recente)
 - **Resolução:** 1920x1080 (desktop)
 

@@ -38,7 +38,7 @@
 **Solução Aplicada:**
 - Criado script `run-tests.bat` para iniciar todos os serviços automaticamente
 - Backend na porta 5000
-- Frontend na porta 3002
+- Frontend na porta 5000
 - MongoDB local
 
 ## Principais Correções Técnicas

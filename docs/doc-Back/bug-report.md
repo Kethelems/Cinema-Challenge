@@ -121,7 +121,7 @@ Teste falhou com HTTPError: 401 Client Error: Unauthorized. O endpoint está ret
 
 📎 **Evidências do Defeito:**
 ```
-HTTPError: 401 Client Error: Unauthorized for url: http://localhost:3000/api/v1/reservations
+HTTPError: 401 Client Error: Unauthorized for url: http://localhost:5000/api/v1/reservations
 ```
 
 🎯 **Resultado Esperado:**

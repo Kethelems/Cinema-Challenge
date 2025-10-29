@@ -2,7 +2,7 @@
 Documentation    Variáveis base para testes de UI
 
 # Base URLs
-${BASE_URL}             http://localhost:3002
+${BASE_URL}             http://localhost:5000
 ${BROWSER}              chrome
 ${TIMEOUT}              10s
 ${IMPLICIT_WAIT}        5s

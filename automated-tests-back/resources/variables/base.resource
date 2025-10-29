@@ -11,8 +11,8 @@ Library    String
 
 *** Variables ***
 # URLs
-${BASE_API_URL}       http://localhost:3000/api/v1
-${BASE_WEB_URL}       http://localhost:3002/
+${BASE_API_URL}       http://localhost:5000/api/v1
+${BASE_WEB_URL}       http://localhost:5000/
 
 # Browser Configuration
 ${BROWSER}          chromium

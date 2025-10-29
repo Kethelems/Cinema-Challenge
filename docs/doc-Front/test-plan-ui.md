@@ -65,7 +65,7 @@ Validar o comportamento funcional da interface do usuário da aplicação Cinema
 | **Ferramentas** | Robot Framework, Selenium, Chrome DevTools |
 | **Frontend** | Cinema App UI (React) |
 | **Ambiente** | Local (desenvolvimento) |
-| **URLs** | Frontend: http://localhost:3002<br>Backend: http://localhost:3000 |
+| **URLs** | Frontend: http://localhost:5000<br>Backend: http://localhost:5000 |
 | **Tipos de Teste** | Funcional \| Manual \| Exploratório \| Automatizado |
 | **Período de Execução** | 20/12/2024 - 30/12/2024 |
 
@@ -263,7 +263,7 @@ tests/
 ### Configurações de Teste:
 ```robot
 *** Variables ***
-${BASE_URL}        http://localhost:3002
+${BASE_URL}        http://localhost:5000
 ${BROWSER}         chrome
 ${TIMEOUT}         10s
 ${IMPLICIT_WAIT}   5s

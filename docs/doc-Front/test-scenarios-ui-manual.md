@@ -18,7 +18,7 @@ Este documento contém cenários de teste para a interface do usuário da aplica
 **Isolamento de Dados:** Email com timestamp deve ser usado para evitar duplicação
 
 **Pré-condição:**
-- Frontend rodando em http://localhost:3002
+- Frontend rodando em http://localhost:5000
 - API backend funcionando
 - Navegador Chrome disponível
 
@@ -32,7 +32,7 @@ Confirmar Senha: password123
 
 **Passos Detalhados:**
 1. Abrir navegador Chrome
-2. Navegar para http://localhost:3002/register
+2. Navegar para http://localhost:5000/register
 3. Aguardar carregamento completo da página
 4. Preencher campo "Nome" com dados de teste
 5. Preencher campo "Email" com email único
@@ -67,7 +67,7 @@ Senha: password123
 ```
 
 **Passos Detalhados:**
-1. Navegar para http://localhost:3002/login
+1. Navegar para http://localhost:5000/login
 2. Aguardar carregamento do formulário
 3. Inserir email nos dados de teste
 4. Inserir senha nos dados de teste
@@ -98,7 +98,7 @@ Senha: admin123
 ```
 
 **Passos Detalhados:**
-1. Navegar para http://localhost:3002/login
+1. Navegar para http://localhost:5000/login
 2. Inserir credenciais de admin
 3. Clicar em "Entrar"
 4. Verificar acesso a funcionalidades administrativas
@@ -125,7 +125,7 @@ Senha: senhaerrada123
 ```
 
 **Passos Detalhados:**
-1. Navegar para http://localhost:3002/login
+1. Navegar para http://localhost:5000/login
 2. Inserir credenciais inválidas
 3. Clicar no botão "Entrar"
 4. Verificar mensagem de erro
@@ -153,7 +153,7 @@ Senha: senhaerrada123
 - Filmes disponíveis no sistema
 
 **Passos Detalhados:**
-1. Acessar página inicial http://localhost:3002
+1. Acessar página inicial http://localhost:5000
 2. Localizar seção de filmes ou menu "Filmes"
 3. Clicar para navegar para lista de filmes
 4. Verificar carregamento da página
@@ -270,7 +270,7 @@ Nome Novo: Kethelem QA Atualizada
 **Dados de Teste:**
 ```
 Usuário: testuser@example.com (role: user)
-URL: http://localhost:3002/admin
+URL: http://localhost:5000/admin
 ```
 
 **Passos Detalhados:**
@@ -299,9 +299,9 @@ URL: http://localhost:3002/admin
 
 **Passos Detalhados:**
 1. Limpar cookies/localStorage do navegador
-2. Tentar acessar http://localhost:3002/profile
-3. Tentar acessar http://localhost:3002/admin
-4. Tentar acessar http://localhost:3002/reservations
+2. Tentar acessar http://localhost:5000/profile
+3. Tentar acessar http://localhost:5000/admin
+4. Tentar acessar http://localhost:5000/reservations
 
 **Resultado Esperado:**
 - Redirecionamento para página de login
@@ -328,7 +328,7 @@ Admin: admintest@example.com
 
 **Passos Detalhados:**
 1. Fazer login como admin (CT-UI-003)
-2. Navegar para http://localhost:3002/admin
+2. Navegar para http://localhost:5000/admin
 3. Verificar carregamento do painel
 4. Verificar funcionalidades disponíveis
 
@@ -402,8 +402,8 @@ Admin: admintest@example.com
 - 🟢 **Baixa:** Bom ter, executar quando o tempo permitir
 
 ### Ambiente de Teste:
-- **Frontend:** http://localhost:3002
-- **Backend API:** http://localhost:3000
+- **Frontend:** http://localhost:5000
+- **Backend API:** http://localhost:5000
 - **Navegador:** Chrome (versão mais recente)
 - **Resolução:** 1920x1080 (desktop)
 
@@ -464,7 +464,7 @@ Admin: admintest@example.com
 - Frontend acessível
 
 **Passos Detalhados:**
-1. Navegar para URL inexistente: http://localhost:3002/pagina-que-nao-existe
+1. Navegar para URL inexistente: http://localhost:5000/pagina-que-nao-existe
 2. Verificar comportamento da aplicação
 3. Tentar navegar de volta
 
@@ -523,8 +523,8 @@ Admin: admintest@example.com
 - `@regressao`: Testes para suíte de regressão
 
 ### Ambiente de Teste:
-- **Frontend:** http://localhost:3002
-- **Backend API:** http://localhost:3000
+- **Frontend:** http://localhost:5000
+- **Backend API:** http://localhost:5000
 - **Navegador:** Chrome (versão mais recente)
 - **Resolução:** 1920x1080 (desktop)
 

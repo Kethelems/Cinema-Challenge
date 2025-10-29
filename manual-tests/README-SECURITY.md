@@ -20,7 +20,7 @@
 
 ```json
 {
-  "base_url": "http://localhost:3000/api/v1",
+  "base_url": "http://localhost:5000/api/v1",
   "test_name": "Seu Nome de Teste",
   "test_email": "seu_email@example.com",
   "test_password": "sua_senha_teste",

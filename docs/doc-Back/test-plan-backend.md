@@ -453,3 +453,4 @@ automated-tests/
 - [Roadmap de Inovações](./innovation-roadmap.md) - Propostas de melhoria
 - [Guia de Testes Manuais](../manual-tests/) - Diretrizes de execução
 - [Testes Automatizados](../automated-tests/) - Implementação Robot Framework
+
