@@ -19,7 +19,7 @@ Este documento apresenta a inovação **Smart Test Execution** para o projeto Ci
 Implementar um sistema inteligente que analisa as mudanças no código (via Git) e executa automaticamente apenas os testes relevantes para as alterações realizadas. Esta abordagem reduz drasticamente o tempo de execução dos testes, mantendo a qualidade e cobertura necessárias.
 
 **Problema Identificado:**
-Durante o desenvolvimento do projeto Cinema App, observei que executar toda a suíte de testes (80+ cenários) a cada pequena alteração consumia tempo desnecessário. Por exemplo, uma mudança apenas no módulo de autenticação não deveria disparar testes de filmes ou reservas.
+Durante o desenvolvimento do projeto Cinema App, observei que executar toda a suíte de testes a cada pequena alteração consumia tempo desnecessário. Por exemplo, uma mudança apenas no módulo de autenticação não deveria disparar testes de filmes ou reservas.
 
 **Arquitetura da Solução:**
 - **Git Analysis**: Análise automática dos arquivos modificados
