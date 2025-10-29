@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-v1.0%20released-green)
 ![Sprint](https://img.shields.io/badge/sprint-08-blue)
-![Semana](https://img.shields.io/badge/semana-15-lightgrey)
+![Semana](https://img.shields.io/badge/semana-16-lightgrey)
 ![Tech](https://img.shields.io/badge/Robot_Framework-✓-green)
 ![Tech](https://img.shields.io/badge/Postman-✓-green)
 ![Type](https://img.shields.io/badge/Testes_Automatizados-Fullstack-blue)
