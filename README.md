@@ -333,7 +333,7 @@ Este projeto foi desenvolvido com apoio e colaboração de:
 ### 🙏 **Agradecimentos Especiais**
 
 - **Equipe Unitest Squad:** Pela colaboração na definição de comportamentos normais na API
-- **Instrutores:**:** Pela prontidão no auxilio de qualquer impedimento.
+- **Instrutores:** Pela prontidão no auxilio de qualquer impedimento.
 ---
 
 ## Créditos
