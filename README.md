@@ -2,8 +2,9 @@
 
 ![Status](https://img.shields.io/badge/status-v1.0%20released-green)
 ![Sprint](https://img.shields.io/badge/sprint-08-blue)
-![Semana](https://img.shields.io/badge/semana-15-lightgrey)
+![Semana](https://img.shields.io/badge/semana-16-lightgrey)
 ![Tech](https://img.shields.io/badge/Robot_Framework-✓-green)
+![Tech](https://img.shields.io/badge/Postman-✓-green)
 ![Type](https://img.shields.io/badge/Testes_Automatizados-Fullstack-blue)
 
 ---
@@ -323,22 +324,17 @@ Os resultados dos testes são armazenados no diretório `/results` e incluem:
 
 Este projeto foi desenvolvido com apoio e colaboração de:
 
-**Colegas da Trilha QA:**
-- **Suporte técnico:** Colegas da turma auxiliaram na resolução de problemas com Robot Framework e configuração de ambiente
-- **Code Review:** Revisão de código e boas práticas compartilhadas durante desenvolvimento
+**Colegas da Trilha QA UnitestSquad:**
+- **Suporte técnico:** Colegas da Squad Unitest auxiliaram exclarecendo duvidas com relação à API
 - **Brainstorming:** Discussões sobre estratégias de teste e cobertura de cenários
-- **Troubleshooting:** Ajuda mútua na resolução de bugs e configurações de ambiente
 
 **Mentoria e Orientação:**
-- **Instrutores:** Orientação sobre melhores práticas de automação e estruturação de projetos
-- **Comunidade:** Troca de experiências e soluções em fóruns e grupos de estudo
+- **Instrutores:** Orientação sobre melhores práticas de automação e estruturação de projetos através de mentorias
 
 ### 🙏 **Agradecimentos Especiais**
 
-- **Equipe de QA:** Pela colaboração na definição de cenários críticos
-- **Desenvolvedores:** Pelo suporte na compreensão das regras de negócio
-- **Comunidade Robot Framework:** Pelas soluções e exemplos compartilhados
-
+- **Equipe Unitest Squad:** Pela colaboração na definição de comportamentos normais na API
+- **Instrutores:** Pela prontidão no auxilio de qualquer impedimento.
 ---
 
 ## Créditos
