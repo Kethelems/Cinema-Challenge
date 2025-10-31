@@ -10,7 +10,7 @@
 ---
 ## 👋 Apresentação Pessoal
 
-Olá! Meu nome é **Kethelem**, tenho **27 anos** e curso **Análise e Desenvolvimento de Sistemas** no **IFRS Campus Rio Grande**. Sou de **Rio Grande**
+Olá! Meu nome é **Kethelem**, tenho **27 anos** e curso **Análise e Desenvolvimento de Sistemas** no **IFRS Campus Rio Grande**. Sou de **Rio Grande, RS.**
 
 ## Descrição Geral
 
