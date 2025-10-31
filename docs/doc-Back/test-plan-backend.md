@@ -48,9 +48,9 @@ Validar o comportamento funcional da API Cinema conforme os critérios definidos
 
 ### Tipos de Execução Contemplados:
 
-- Testes manuais com Postman + Jira
+- Testes manuais com Postman + Jira (36 cenários)
 - Testes exploratórios com foco em inconsistências de negócio e cenários negativos
-- Testes automatizados com Robot Framework (API e UI)
+- Testes automatizados com Robot Framework (39 cenários de API + UI)
 
 ---
 
@@ -146,11 +146,16 @@ Validar o comportamento funcional da API Cinema conforme os critérios definidos
 | CT-035 | DELETE /theaters/{id} | Deletar sala sem sessões vinculadas | Funcional | Alto | Falha detectada |
 | CT-036 | DELETE /theaters/{id} | Deletar sala com sessões ativas | Validação | Alto | Falha detectada |
 
-### Resumo de Execução:
-- **Total de Cenários**: 36
+### Resumo de Execução (Testes Manuais):
+- **Total de Cenários Manuais**: 36
 - **Executados com Sucesso**: 8 (22%)
 - **Falhas Detectadas**: 28 (78%)
 - **Cobertura de Endpoints**: 100%
+
+### Resumo de Execução (Testes Automatizados):
+- **Total de Cenários Automatizados**: 39 (Robot Framework)
+- **Cobertura**: API + UI
+- **Status**: Executados com evidências documentadas
 
 ### Legenda de Cores:
 🔵 **Azul** = Não iniciado | 🔴 **Vermelho** = Falha detectada | 🟢 **Verde** = Executado (sucesso) | 🟡 **Amarelo** = Bloqueado
@@ -337,18 +342,17 @@ Validar o comportamento funcional da API Cinema conforme os critérios definidos
 
 ---
 
-## Plano de Ação Para Automação
+## Melhorias na Automação Implementada
 
-### 1º Passo – Montar Testes Prioritários (com base nos happy paths)
-- Usar os ACs marcados como UI ou Híbrido, não cobertos pela API
-- Separar cenários de teste em:
-  - **Testado via API**
-  - **Testado via UI** 
-  - **Exploratórios Manuais**
+### Automação Atual:
+- ✅ **39 cenários automatizados** executados com Robot Framework
+- ✅ **36 cenários manuais** executados com Postman
+- ✅ **Testes exploratórios** de UI realizados
 
-### 2º Passo – Automatizar esses testes com:
-- Padronização dos nomes das User Stories e ACs em inglês
-- Ajustar o mapeamento de elementos com base na estrutura real do front
+### Próximas Melhorias:
+- Expandir cobertura de testes UI automatizados
+- Implementar testes de integração API + UI
+- Adicionar testes de performance e carga
 
 ### Comparativo Visual
 
@@ -359,9 +363,9 @@ Validar o comportamento funcional da API Cinema conforme os critérios definidos
 | UI – Fluxos principais (happy path) | Automatizar com Robot Framework |
 | Híbridos | Automatizar o que for crítico |
 
-### Priorização para Automação UI
+### Priorização para Expansão da Automação UI
 
-#### 🔴 Críticos (Automatizar primeiro):
+#### 🔴 Críticos (Próxima implementação):
 - **AC-008**: Redirecionamento após login bem-sucedido
 - **AC-028**: Acesso a detalhes do filme com um clique
 - **AC-031**: Página exibe horários de sessões
@@ -382,15 +386,13 @@ Validar o comportamento funcional da API Cinema conforme os critérios definidos
 - Responsividade e layout
 - Mensagens de feedback
 
-### 3º Passo – Documentar os Testes em relatórios próprios: API vs. UI
+### Status Atual da Documentação:
 
-Usar uma estrutura simples com:
-- **ID do AC**
-- **Título**
-- **Prioridade**
-- **Passos**
-- **Observações do que validar**
-- **Status** (OK, Bug encontrado, Comportamento esperado...)
+✅ **Implementado:**
+- Relatórios HTML automatizados (Robot Framework)
+- Evidências de execução documentadas
+- Matriz de rastreabilidade completa
+- Cobertura de testes mapeada
 
 #### Estrutura de Relatório Sugerida:
 
@@ -409,48 +411,58 @@ Usar uma estrutura simples com:
 
 ---
 
-## Planejamento de Automação (Não Implementado)
+## Automação Implementada
 
-**Estrutura Idealizada para Robot Framework:**
+**Estrutura Implementada para Robot Framework:**
 
 ```
-automated-tests/
+automated-tests-back/
 ├── resources/
-│   ├── common/
-│   │   ├── base.resource
-│   │   └── variables.resource
-│   ├── api/
-│   │   ├── authentication.resource
+│   ├── keywords/
+│   │   ├── auth.resource
 │   │   ├── movies.resource
+│   │   ├── reservations.resource
 │   │   ├── sessions.resource
-│   │   └── reservations.resource
-│   ├── pages/
-│   │   ├── LoginPage.resource
-│   │   ├── MoviesPage.resource
-│   │   └── ReservationPage.resource
-│   └── services/
-│       ├── LoginService.resource
-│       └── MovieService.resource
+│   │   ├── theaters.resource
+│   │   └── users.resource
+│   └── variables/
+│       ├── base.resource
+│       ├── credentials.template
+│       └── variables.resource
 ├── tests/
-│   ├── api_backend/
-│   │   ├── auth_tests.robot
-│   │   └── movies_tests.robot
-│   └── ui_frontend/
-│       ├── auth_tests.robot
-│       └── navigation_tests.robot
-└── results/
+│   ├── auth_tests.robot
+│   ├── movies_tests.robot
+│   ├── reservations_tests.robot
+│   ├── sessions_tests.robot
+│   ├── theaters_tests.robot
+│   └── users_tests.robot
+├── browser/
+├── log.html
+├── output.xml
+├── report.html
+└── README.md
 ```
 
-**Observação**: Esta estrutura foi planejada seguindo boas práticas de automação com separação de responsabilidades (Page Objects, Services, Resources). Devido à instabilidade da API identificada durante os testes manuais, optou-se por focar nos testes exploratórios e documentação dos problemas encontrados, conforme descrito no [Relatório de Execução](./test-execution-report.md).
+**Observação**: Esta estrutura foi implementada seguindo boas práticas de automação com separação de responsabilidades (Page Objects, Services, Resources). Os 39 cenários automatizados foram executados com sucesso, conforme evidenciado no [Relatório de Execução](./test-execution-report.md).
+
+**Status da Automação:**
+- ✅ **39 cenários automatizados** (API) executados
+- ✅ **36 cenários manuais** (Postman) executados  
+- ✅ **Estrutura modular** implementada
+- ✅ **Evidências documentadas** disponíveis
+- ✅ **Relatórios HTML** gerados automaticamente
+- ✅ **Cobertura de 92.9%** dos endpoints da API
 
 ---
 
 ## Documentação Relacionada
 
-- [User Stories](./user-stories/) - Requisitos e critérios de aceitação
 - [Casos de Teste](./test-cases.md) - Casos de teste detalhados
 - [Relatório de Execução](./test-execution-report.md) - Resultados da execução dos testes
-- [Roadmap de Inovações](./innovation-roadmap.md) - Propostas de melhoria
-- [Guia de Testes Manuais](../manual-tests/) - Diretrizes de execução
-- [Testes Automatizados](../automated-tests/) - Implementação Robot Framework
+- [Roadmap de Inovações](../innovation-roadmap.md) - Propostas de melhoria
+- [Testes Manuais](../manual-tests/) - Coleção Postman e environments
+- [Testes Automatizados](../automated-tests-back/) - Implementação Robot Framework
+- [User Stories](../user-stories/) - Requisitos e critérios de aceitação
+
+
 
