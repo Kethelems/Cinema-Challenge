@@ -98,7 +98,7 @@ Cinema API Tests
 | base_url | http://localhost:5000/api/v1 |
 | token_user | (definido após login válido) |
 | token_admin | (definido após login de admin) |
-| user_email | maria_qa_{{timestamp}}@example.com |
+| user_email | kethelem_qa_{{timestamp}}@example.com |
 | user_password | Teste@123 |
 | movie_id | (definido após criação de filme) |
 | session_id | (definido após criação de sessão) |
