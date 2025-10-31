@@ -8,6 +8,9 @@
 ![Type](https://img.shields.io/badge/Testes_Automatizados-Fullstack-blue)
 
 ---
+## 👋 Apresentação Pessoal
+
+Olá! Meu nome é **Kethelem**, tenho **27 anos** e curso **Análise e Desenvolvimento de Sistemas** no **IFRS Campus Rio Grande**. Sou de **Rio Grande**
 
 ## Descrição Geral
 
