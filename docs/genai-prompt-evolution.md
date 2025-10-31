@@ -138,21 +138,6 @@ tentando reservar ingressos simultaneamente durante lançamento de filme popular
 - **Escalabilidade:** Fácil adição de novos cenários
 - **ROI:** Redução de bugs em produção
 
----
-
-## 💡 Diferencial Deste Prompt
-
-### **Vs. Prompt Genérico:**
-- ✅ **Específico para cinema** - Considera regras de negócio únicas
-- ✅ **Contexto técnico real** - Stack e ferramentas atuais
-- ✅ **Problemas concretos** - Baseado em falhas reais identificadas
-- ✅ **Implementação prática** - Foco em Robot Framework
-
-### **Vs. Prompt do Amigo:**
-- ✅ **Mais detalhado** - Contexto completo do projeto
-- ✅ **Métricas específicas** - 84.6% sucesso, 6 falhas, etc.
-- ✅ **Roadmap temporal** - 30/60/90 dias
-- ✅ **Exemplos de uso** - Cenários específicos de aplicação
 
 ---
 
