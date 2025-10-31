@@ -52,8 +52,8 @@ Este documento contém cenários detalhados de teste manual para os endpoints da
 **Dados de Teste:**
 ```json
 {
-  "name": "Maria QA",
-  "email": "Maria_qa_<timestamp>@example.com",
+  "name": "Kethelem QA",
+  "email": "kethelem_qa_<timestamp>@example.com",
   "password": "Teste@1234"
 }
 ```
@@ -86,7 +86,7 @@ Este documento contém cenários detalhados de teste manual para os endpoints da
 ```json
 {
   "name": "Teste Malformado",
-  "email": "Maria_qa_<timestamp>example.com",
+  "email": "Kethelem_qa_<timestamp>example.com",
   "password": "Teste@123"
 }
 ```
@@ -152,7 +152,7 @@ Este teste assume que política de senha forte está implementada
 **Dados de Teste:**
 ```json
 {
-  "email": "Maria_login@example.com",
+  "email": "kethelem_login@example.com",
   "password": "Teste@123"
 }
 ```
@@ -183,7 +183,7 @@ Este teste assume que política de senha forte está implementada
 **Dados de Teste:**
 ```json
 {
-  "email": "Maria_login@example.com",
+  "email": "kethelem_login@example.com",
   "password": "senhaErrada"
 }
 ```
