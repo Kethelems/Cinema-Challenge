@@ -8,10 +8,6 @@
 ![Type](https://img.shields.io/badge/Testes_Automatizados-Fullstack-blue)
 
 ---
-## 👋 Apresentação Pessoal
-
-Olá! Meu nome é **Kethelem**, tenho **27 anos** e curso **Análise e Desenvolvimento de Sistemas** no **IFRS Campus Rio Grande**. Sou de **Rio Grande, RS.**
-
 ## Descrição Geral
 
 Este repositório contém a implementação completa de testes (manuais e automatizados) aplicados à aplicação *Cinema App* — um sistema de gerenciamento de filmes com operações de CRUD, autenticação e reservas. O projeto foi desenvolvido como parte do **Challenge Final** da trilha de QA, demonstrando domínio sobre planejamento estratégico, execução de testes, automação e documentação técnica.
@@ -47,7 +43,6 @@ Este repositório contém a implementação completa de testes (manuais e automa
 - [Colaboração](#colaboração)
 - [Créditos](#créditos)
 - [Referências Externas](#referências-externas)
-- [Sobre Mim](#sobre-mim)
 - [Versão em Inglês](#english-version)
 
 ---
