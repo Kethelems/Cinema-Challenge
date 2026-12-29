@@ -43,7 +43,6 @@ This repository contains the complete implementation of tests (manual and automa
 - [Collaboration](#collaboration)
 - [Credits](#credits)
 - [External References](#external-references)
-- [About Me](#about-me)
 - [Portuguese Version](#portuguese-version)
 
 ---
@@ -287,25 +286,6 @@ This project was developed based on the **Cinema App** application, created by J
 
 - [Original back-end repository](https://github.com/juniorschmitz/cinema-challenge-back)
 - [Original front-end repository](https://github.com/juniorschmitz/cinema-challenge-front)
-
----
-
-## About Me
-
-**Name:** Kethelem da Cruz Socoowski  
-**Age:** [Insert your age]  
-**Course:** [Insert your course]  
-**Semester:** [Insert current semester]  
-**City:** [Insert your city]  
-**Physical Characteristics:**
-- **Eye color:** [Insert eye color]
-- **Hair color:** [Insert hair color]
-- **Skin color:** [Insert skin color]
-- **Current clothing:** [Insert clothing type and color]
-
-I am a student focused on Quality Assurance and test automation. This project demonstrates my ability for strategic planning, test execution, and professional technical documentation.
-
-**Contact:** [Insert your LinkedIn]
 
 ---
 
